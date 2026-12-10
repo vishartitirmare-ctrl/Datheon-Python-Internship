@@ -1,48 +1,39 @@
-Task 4 – Python Chatbot
+Task 1 – Hangman Game
 
 Project Description
 
-This project is a simple rule-based interactive chatbot developed using Python. It interacts with users through the terminal and provides responses to different messages.
+This project is a simple Hangman word-guessing game developed using Python. The player tries to guess a hidden word one letter at a time.
 
 Features
 
-- Greets users and asks for their name.
-- Responds to basic greetings and questions.
-- Tells random jokes and interesting facts.
-- Provides mood-based and hobby-based responses.
-- Displays the current date and time.
-- Handles unknown messages with random responses.
-- Detects some random or meaningless inputs.
-- Allows users to end the conversation by typing "bye" or "exit".
+- Random word selection.
+- Displays blanks for hidden letters.
+- Accepts one letter at a time.
+- Checks correct and incorrect guesses.
+- Allows a maximum of 6 incorrect attempts.
+- Prevents repeated guesses.
+- Displays win or loss messages.
+- Offers an option to play again.
 
 Technologies Used
 
 - Python 3
-- VS Code
 
 Python Concepts Used
 
-- Functions
-- Conditional statements ("if", "elif", "else")
+- Variables
+- Conditional statements
 - While loops
-- Lists and dictionaries
-- User input and output
+- Lists
 - Random module
-- String operations
+- User input and output
 
 How to Run
 
-1. Install Python on your computer.
-2. Open the project folder in VS Code.
-3. Open the terminal.
-4. Run the following command:
+Open the terminal and type:
 
-python chatbot.py
+python hangman.py
 
-Project Type
+Project
 
-Python Programming Internship – Task 4
-
-Author
-
-Datheon AI Studio Internship Participant
+Python Programming Internship – Task 1
