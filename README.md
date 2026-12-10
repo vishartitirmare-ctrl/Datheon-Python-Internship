@@ -1,39 +1,48 @@
-# Datheon-Python-Internship
-Datheon Python Internship
+Task 4 – Python Chatbot
 
-Task 1: Hangman Word Guessing Game
+Project Description
 
-Description
-
-This is a simple, terminal-based Hangman game developed using Python.
-
-The player has to guess a hidden word by entering one letter at a time. The game allows a maximum of 6 incorrect attempts.
+This project is a simple rule-based interactive chatbot developed using Python. It interacts with users through the terminal and provides responses to different messages.
 
 Features
 
-- Random word selection
-- Letter-by-letter guessing
-- Maximum 6 incorrect attempts
-- Tracks already guessed letters
-- Prevents repeated guesses from reducing attempts
-- Input validation
-- ASCII Hangman display
-- Win and Game Over messages
+- Greets users and asks for their name.
+- Responds to basic greetings and questions.
+- Tells random jokes and interesting facts.
+- Provides mood-based and hobby-based responses.
+- Displays the current date and time.
+- Handles unknown messages with random responses.
+- Detects some random or meaningless inputs.
+- Allows users to end the conversation by typing "bye" or "exit".
 
 Technologies Used
 
-- Python
+- Python 3
+- VS Code
+
+Python Concepts Used
+
+- Functions
+- Conditional statements ("if", "elif", "else")
+- While loops
+- Lists and dictionaries
+- User input and output
 - Random module
+- String operations
 
 How to Run
 
-1. Install Python.
-2. Download or clone this repository.
-3. Open the project folder in VS Code.
+1. Install Python on your computer.
+2. Open the project folder in VS Code.
+3. Open the terminal.
 4. Run the following command:
 
-python hangman.py
+python chatbot.py
 
-Internship
+Project Type
 
-Datheon AI Studio – Python Programming Internship
+Python Programming Internship – Task 4
+
+Author
+
+Datheon AI Studio Internship Participant
